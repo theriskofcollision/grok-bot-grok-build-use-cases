@@ -2,6 +2,8 @@
 
 Grok Build was previously called Cursor, and its cloud agents are now part of Grok Build. This list was compiled on 18 December 2026 from published sources.
 
+**Searchable directory:** [Grok Bot & Grok Build Use-Case Directory](https://use-case-directory.apps.grok.bot) lets you search these use cases by industry. It has 14,678 verified entries after merging obvious duplicates, and a separate Recipe Library tab with 11,064 entries. Every entry keeps its original source link and attribution.
+
 ## Counts
 
 | List | Entries |
